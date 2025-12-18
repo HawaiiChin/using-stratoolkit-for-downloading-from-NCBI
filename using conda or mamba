@@ -1,0 +1,7 @@
+conda install -c bioconda sra-tools
+
+prefetch –version
+fasterq-dump –version
+
+prefetch SRR390728
+fasterq-dump --split-files SRR390728.sra
